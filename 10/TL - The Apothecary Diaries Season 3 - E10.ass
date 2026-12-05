@@ -1,0 +1,308 @@
+[Script Info]
+Title: pn-SomeSubs - The Apothecary Diaries Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ssrly,Trebuchet MS,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,60,1
+Style: Default,Trebuchet MS,57,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:30.00,0:01:40.00,ssrly,,0,0,0,,{\fs40\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Riley\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:01:32.07,0:01:34.00,ssrly,,0,0,0,,Batı Başkent'teki ikinci günüm.
+Dialogue: 0,0:01:34.00,0:01:39.48,ssrly,,0,0,0,,Jinshi-sama ve Basen bir toplantı için dışarıda yemek yerken Lahan beni yanına çağırdı.
+Dialogue: 0,0:01:40.08,0:01:42.88,ssrly,,0,0,0,,Evet, sanırım bundan hiç bahsetmedim.
+Dialogue: 0,0:01:44.08,0:01:46.64,ssrly,,0,0,0,,Ben de buraya getirildim.
+Dialogue: 0,0:01:46.64,0:01:50.80,ssrly,,0,0,0,,Birçok nedenle ama...
+Dialogue: 0,0:01:50.80,0:01:54.88,ssrly,,0,0,0,,Sayısal bir şey ise Lahan'ın neden kabul ettiğini anlayabiliyorum ama..
+Dialogue: 0,0:01:55.56,0:01:59.32,ssrly,,0,0,0,,Patronumuz şehirden ayrılmak istemediği için onun yerine geldik.
+Dialogue: 0,0:01:59.32,0:02:02.24,ssrly,,0,0,0,,Ne kadar da işe yaramaz bir patron.
+Dialogue: 0,0:02:02.24,0:02:08.11,ssrly,,0,0,0,,Maomao, bu yönünü seviyorum ama gerçekten daha dikkatli olman gerekiyor.
+Dialogue: 0,0:02:08.11,0:02:10.52,ssrly,,0,0,0,,Peki konuşmak istediğiniz şey neydi?
+Dialogue: 0,0:02:10.52,0:02:11.68,ssrly,,0,0,0,,Şey..
+Dialogue: 0,0:02:13.12,0:02:14.20,ssrly,,0,0,0,,Bu..
+Dialogue: 0,0:02:17.52,0:02:20.12,ssrly,,0,0,0,,Beyaz Leydi'yi beraber görmüştük.
+Dialogue: 0,0:02:20.12,0:02:24.12,ssrly,,0,0,0,,Evet gördük ama..
+Dialogue: 0,0:02:25.12,0:02:26.40,ssrly,,0,0,0,,Bu da kim?
+Dialogue: 0,0:02:27.12,0:02:29.36,ssrly,,0,0,0,,Bu adam Beyaz Leydi'nin tiyatrosundaydı.
+Dialogue: 0,0:02:29.36,0:02:31.36,ssrly,,0,0,0,,Ve onu burada, Batı Başkent'de bulduk.
+Dialogue: 0,0:02:31.36,0:02:35.00,ssrly,,0,0,0,,Evet, bu adamın o olduğuna eminim.
+Dialogue: 0,0:02:35.00,0:02:38.68,ssrly,,0,0,0,,Rikuson, gördüğü hiçbir yüzü unutmaz.
+Dialogue: 0,0:02:38.68,0:02:40.56,ssrly,,0,0,0,,Bu benim tek yeteneğim.
+Dialogue: 0,0:02:41.32,0:02:48.56,ssrly,,0,0,0,,Bu, o yüzleri ayırt edemeyen tuhaf stratejist ile çalışırken çok işe yarar olmalı.
+Dialogue: 0,0:02:48.56,0:02:50.08,ssrly,,0,0,0,,Bu ne zaman oldu?
+Dialogue: 0,0:02:50.08,0:02:52.15,ssrly,,0,0,0,,İki gün kadar önce.
+Dialogue: 0,0:02:52.15,0:02:56.16,ssrly,,0,0,0,,Arabalara eşya taşıyan yardımcılardan biri gibi davranıyordu.
+Dialogue: 0,0:02:56.16,0:02:59.68,ssrly,,0,0,0,,Ve taşıdığı Shaoh'dan bir tüccara ait bir valizdi.
+Dialogue: 0,0:02:59.68,0:03:05.52,ssrly,,0,0,0,,Shaoh... Buranın batısında, çöle yerleşmiş yabancı bir ulus.
+Dialogue: 0,0:03:05.52,0:03:11.08,ssrly,,0,0,0,,Yanlış hatırlamıyorsam, geçen sene gelen iki elçi oralıydı.
+Dialogue: 0,0:03:11.68,0:03:17.20,ssrly,,0,0,0,,Ve onlardan biri feifa tabancası için Shi klanı ile anlaşma yapıyordu.
+Dialogue: 0,0:03:19.04,0:03:21.28,ssrly,,0,0,0,,Bu kulağa kötü geliyor.
+Dialogue: 0,0:03:21.28,0:03:24.18,ssrly,,0,0,0,,Evet, bu kulağa çok kötü geliyor.
+Dialogue: 0,0:03:24.20,0:03:32.19,ssrly,,0,0,0,,Li ulusunda işlerle uğraşan adamın tanımı, Batı Başkent'teki Shaohlu tüccarları tanıyan adamınınkiyle uyuşuyor.
+Dialogue: 0,0:03:32.19,0:03:34.96,ssrly,,0,0,0,,Üstüne üstlük, Beyaz Leydi, afyon,
+Dialogue: 0,0:03:34.96,0:03:39.36,ssrly,,0,0,0,,ve bileklerinde beyaz yılan sembolü taşıyan haydutlar...
+Dialogue: 0,0:03:39.76,0:03:44.20,ssrly,,0,0,0,,Ulusal niteliğinden ötürü Shaoh'un dokunulmaz olduğundan bahsetmeye gerek bile yok.
+Dialogue: 0,0:03:44.84,0:03:47.44,ssrly,,0,0,0,,Peki benden ne yapmamı istiyorsun?
+Dialogue: 0,0:03:47.44,0:03:49.64,ssrly,,0,0,0,,Ziyafetlere katılmana ihtiyacım var.
+Dialogue: 0,0:03:49.64,0:03:52.21,ssrly,,0,0,0,,Sırf bunun için sana bir oda hazırlattık.
+Dialogue: 0,0:03:52.21,0:03:55.21,ssrly,,0,0,0,,Şu an sen La klanının prensesisin.
+Dialogue: 0,0:03:58.16,0:03:59.40,ssrly,,0,0,0,,Böyle tepki verme.
+Dialogue: 0,0:03:59.40,0:04:02.40,ssrly,,0,0,0,,Bak, Rikuson'u korkutuyorsun.
+Dialogue: 0,0:04:02.40,0:04:05.28,ssrly,,0,0,0,,Ben hiçbir şey görmedim.
+Dialogue: 0,0:04:06.76,0:04:11.48,ssrly,,0,0,0,,Başka bir deyişle, riske atmak istemediği önemli bir iş anlaşması var.
+Dialogue: 0,0:04:12.71,0:04:16.80,ssrly,,0,0,0,,Eğer o adam gerçekten o kişi ise Beyaz Leydi de onunla beraberdir, değil mi?
+Dialogue: 0,0:04:17.80,0:04:23.36,ssrly,,0,0,0,,Eğer öyleyse, simyayla elde edilmiş bilinmeyen kimyasallarla zehirlenebiliriz!
+Dialogue: 0,0:04:23.72,0:04:24.92,ssrly,,0,0,0,,Merak ediyorsun, değil mi?
+Dialogue: 0,0:04:25.88,0:04:27.64,ssrly,,0,0,0,,Bu adil değil!
+Dialogue: 0,0:04:28.25,0:04:32.25,ssrly,,0,0,0,,Onları yakalarsan, zehirlerini incelemene izin veririm.
+Dialogue: 0,0:04:35.32,0:04:37.60,ssrly,,0,0,0,,İlgini çekmediyse başka tabii,
+Dialogue: 0,0:04:39.00,0:04:41.60,ssrly,,0,0,0,,Bunu şartsız kabul etmek sinir bozucu.
+Dialogue: 0,0:04:41.60,0:04:43.08,ssrly,,0,0,0,,Karşılığında bir şey...
+Dialogue: 0,0:04:44.26,0:04:47.72,ssrly,,0,0,0,,Gördüğün bir yüzü bir daha asla unutmadığını söylemiştin, değil mi?
+Dialogue: 0,0:04:48.27,0:04:51.00,ssrly,,0,0,0,,Evet, sıkıcı bir hile biliyorum.
+Dialogue: 0,0:04:51.00,0:04:55.92,ssrly,,0,0,0,,O halde birilerinin yüzlerine bakıp baba çocuk olup olmadıklarını anlayabilir misin?
+Dialogue: 0,0:04:55.92,0:05:01.00,ssrly,,0,0,0,,Emin değilim. Bu sadece benim fikrim olur.
+Dialogue: 0,0:05:01.00,0:05:04.84,ssrly,,0,0,0,,Daha güvenilir bir şey olmadıkça sözlerim kanıt sayılmaz.
+Dialogue: 0,0:05:05.68,0:05:07.08,ssrly,,0,0,0,,Aynen öyle.
+Dialogue: 0,0:05:07.08,0:05:11.24,ssrly,,0,0,0,,Ebeveynlerden çocuklara aktarılan birçok fiziksel özellik vardır
+Dialogue: 0,0:05:11.24,0:05:15.04,ssrly,,0,0,0,,ancak bu sadece olasılığı arttırmaya yardımcı olur, kesin kanıt teşkil etmez.
+Dialogue: 0,0:05:15.04,0:05:17.76,ssrly,,0,0,0,,Yardımcı olamadığım için üzgünüm.
+Dialogue: 0,0:05:17.76,0:05:20.30,ssrly,,0,0,0,,Lütfen, sorun değil.
+Dialogue: 0,0:05:20.30,0:05:21.52,ssrly,,0,0,0,,Ayrıca...
+Dialogue: 0,0:05:21.52,0:05:24.30,ssrly,,0,0,0,,Küstahça talebim için beni affedin ama
+Dialogue: 0,0:05:24.30,0:05:27.30,ssrly,,0,0,0,,Efendi Lakan'ın malikanesini bir kez olsun ziyaret eder misin?
+Dialogue: 0,0:05:29.20,0:05:32.31,ssrly,,0,0,0,,Bu konuyu açmasan olmaz mıydı?
+Dialogue: 0,0:05:33.44,0:05:34.76,ssrly,,0,0,0,,Özür dilerim.
+Dialogue: 0,0:05:36.32,0:05:38.26,ssrly,,0,0,0,,Artık işime geri dönmeliyim.
+Dialogue: 0,0:05:43.79,0:05:45.01,ssrly,,0,0,0,,Gelmiyorsun yani?
+Dialogue: 0,0:05:45.25,0:05:47.86,ssrly,,0,0,0,,Talebini reddediyorum.
+Dialogue: 0,0:05:48.58,0:05:51.07,ssrly,,0,0,0,,Hadi ama, bu kadar kızma.
+Dialogue: 0,0:05:51.07,0:05:54.38,ssrly,,0,0,0,,Batı tüccarlarından mal almak istemiyor musun?
+Dialogue: 0,0:05:54.38,0:05:58.46,ssrly,,0,0,0,,Ufak tefek şeylerle bana rüşvet vermeye mi çalışıyorsun? Tabii ki istiyorum.
+Dialogue: 0,0:05:58.96,0:06:00.34,ssrly,,0,0,0,,Ah, bu arada.
+Dialogue: 0,0:06:01.30,0:06:04.34,ssrly,,0,0,0,,Dün gece seninle Basen arasında {\i1}hiçbir şey{\i0} olmadığını duydum.
+Dialogue: 0,0:06:08.99,0:06:10.72,ssrly,,0,0,0,,Basen bir bakir-
+Dialogue: 0,0:06:10.72,0:06:12.35,ssrly,,0,0,0,,Söylemene gerek yok.
+Dialogue: 0,0:06:12.35,0:06:16.62,ssrly,,0,0,0,,Söylemene gerek yok yani zavallı adamı ifşalama.
+Dialogue: 0,0:06:16.99,0:06:19.13,ssrly,,0,0,0,,Ah,pardon.
+Dialogue: 0,0:06:19.84,0:06:23.47,ssrly,,0,0,0,,O yaştaki erkekler bunun başkaları tarafından bilinmesini istemiyor.
+Dialogue: 0,0:06:24.13,0:06:25.23,ssrly,,0,0,0,,Hey Maomao.
+Dialogue: 0,0:06:25.23,0:06:29.22,ssrly,,0,0,0,,İmparatorun erkek kardeşinden çocuk yapmayı rica etmeye ne dersin?
+Dialogue: 0,0:06:30.54,0:06:34.40,ssrly,,0,0,0,,Eminim sende  eninde sonunda denemek istiyorsundur.
+Dialogue: 0,0:06:34.40,0:06:37.78,ssrly,,0,0,0,,Onunla yapmaya ne dersin?
+Dialogue: 0,0:06:37.78,0:06:41.63,ssrly,,0,0,0,,Çocuklar ondan olursa ihtiyaçları olan bütün destekleri aldıklarından emin olacağım.
+Dialogue: 0,0:06:41.63,0:06:44.38,ssrly,,0,0,0,,Onun cariyesi olmaya çalış demiyorum.
+Dialogue: 0,0:06:44.38,0:06:46.77,ssrly,,0,0,0,,Sadece onunla tutkulu birkaç gece geçir.
+Dialogue: 0,0:06:46.77,0:06:49.58,ssrly,,0,0,0,,Bir varis de işimize yarardı.
+Dialogue: 0,0:06:49.58,0:06:51.06,ssrly,,0,0,0,,O zaman neden sen yapmıyorsun?
+Dialogue: 0,0:06:51.06,0:06:53.25,ssrly,,0,0,0,,Uygun birini bulamıyorum.
+Dialogue: 0,0:06:53.68,0:06:56.58,ssrly,,0,0,0,,İmparatorun erkek kardeşi kullanılması gereken bir kaynak.
+Dialogue: 0,0:06:56.58,0:07:01.17,ssrly,,0,0,0,,O yara iziyle bile ondan daha güzel hiç kimse yok.
+Dialogue: 0,0:07:01.17,0:07:04.40,ssrly,,0,0,0,,Git, bir büyücüden seni kadına dönüştürmesini iste o zaman.
+Dialogue: 0,0:07:04.40,0:07:05.95,ssrly,,0,0,0,,Böyle bir büyücü mü var?!
+Dialogue: 0,0:07:06.50,0:07:07.51,ssrly,,0,0,0,,Tabii ki yok.
+Dialogue: 0,0:07:09.34,0:07:11.54,ssrly,,0,0,0,,Lahan Jinshi-sama'yla beraber olmasa da
+Dialogue: 0,0:07:11.54,0:07:15.58,ssrly,,0,0,0,,Eğer biri onunla çocuk yaparsa ona yeterince yakın olabileceğini düşünüyor.
+Dialogue: 0,0:07:15.82,0:07:20.99,ssrly,,0,0,0,,Maomao! Bir kız dahi olsa ona her türlü destek sağlayacağım.
+Dialogue: 0,0:07:20.99,0:07:24.96,ssrly,,0,0,0,,Bu yüzden imparatorun erkek kardeşinden rica et-
+Dialogue: 0,0:07:35.41,0:07:36.70,ssrly,,0,0,0,,Sizi bekliyorduk.
+Dialogue: 0,0:07:38.48,0:07:42.46,ssrly,,0,0,0,,Şimdi, lütfen giyinin.
+Dialogue: 0,0:07:55.17,0:07:56.62,ssrly,,0,0,0,,Sonunda bitti.
+Dialogue: 0,0:07:56.78,0:07:59.82,ssrly,,0,0,0,,Beni giyindirmek için bir saat harcadıklarına inanamıyorum.
+Dialogue: 0,0:08:06.69,0:08:08.47,ssrly,,0,0,0,,Bunu takmamı istiyorlar sanırım.
+Dialogue: 0,0:08:16.11,0:08:19.09,ssrly,,0,0,0,,Bir anlığına o saç tokası olduğunu sandım.
+Dialogue: 0,0:08:19.76,0:08:23.63,ssrly,,0,0,0,,Ay ve çiçekler. Gelincik çiçeği deseni.
+Dialogue: 0,0:08:23.63,0:08:26.32,ssrly,,0,0,0,,Anlamı ne acaba?
+Dialogue: 0,0:08:41.89,0:08:44.27,ssrly,,0,0,0,,Lütfen, lütfen tadını çıkarın.
+Dialogue: 0,0:08:45.97,0:08:47.50,ssrly,,0,0,0,,Bu kesin bu.
+Dialogue: 0,0:08:47.90,0:08:52.77,ssrly,,0,0,0,,Uryuu. Leydi Lishu'nun babasından bahsediyor.
+Dialogue: 0,0:08:56.52,0:09:00.18,ssrly,,0,0,0,,Sanırım üvey abla, güzel yüzlerin vasat bir hayranı
+Dialogue: 0,0:09:01.30,0:09:05.79,ssrly,,0,0,0,,Ayrıca erkek ve kadınların aynı ziyafette bulunması nadir bir durum.
+Dialogue: 0,0:09:05.79,0:09:07.98,ssrly,,0,0,0,,Ama nedenini şu an anlıyorum.
+Dialogue: 0,0:09:10.08,0:09:16.98,ssrly,,0,0,0,,Babam batı şölenlerinin dans ve yemeğe daha çok önem verdiğini söylemişti.
+Dialogue: 0,0:09:16.98,0:09:17.90,ssrly,,0,0,0,,Ama leziz gözüküyor.
+Dialogue: 0,0:09:25.23,0:09:27.26,ssrly,,0,0,0,,Tuzlu çinekop.
+Dialogue: 0,0:09:27.47,0:09:29.36,ssrly,,0,0,0,,İçinde tuhaf bir şey yok.
+Dialogue: 0,0:09:30.40,0:09:34.26,ssrly,,0,0,0,,Zehir tadımcısı işimi yapabilmem için yemeklerin görünüş ve tatlarını hatırlamalıyım.
+Dialogue: 0,0:09:35.89,0:09:38.42,ssrly,,0,0,0,,Teşekkür ederim, Efendi Rikuson.
+Dialogue: 0,0:09:38.42,0:09:40.56,ssrly,,0,0,0,,Lütfen rütbeleri görmezden gelelim.
+Dialogue: 0,0:09:40.56,0:09:43.56,ssrly,,0,0,0,,{\i1}Leydi {\i0}Maomao.
+Dialogue: 0,0:09:44.29,0:09:46.27,ssrly,,0,0,0,,O halde sadece Rikuson.
+Dialogue: 0,0:09:46.27,0:09:47.60,ssrly,,0,0,0,,O halde Maomao.
+Dialogue: 0,0:09:48.57,0:09:50.70,ssrly,,0,0,0,,Ben çok dayanıklı değilim.
+Dialogue: 0,0:09:50.70,0:09:52.83,ssrly,,0,0,0,,Benim yerime bunu içerseniz minnettar olurum.
+Dialogue: 0,0:09:53.54,0:09:56.58,ssrly,,0,0,0,,İçeceğe tuhaf bir şey karışmış olmasını istemeyiz.
+Dialogue: 0,0:09:58.24,0:10:01.50,ssrly,,0,0,0,,Üzüm şarabı. Çok güçlü bir alkol değil.
+Dialogue: 0,0:10:08.35,0:10:09.44,ssrly,,0,0,0,,Bu yeterli olur mu?
+Dialogue: 0,0:10:14.27,0:10:15.65,ssrly,,0,0,0,,Teşekkür ederim.
+Dialogue: 0,0:10:16.30,0:10:19.98,ssrly,,0,0,0,,Boşuna o tuhaf stratejist için çalışmıyor.
+Dialogue: 0,0:10:20.29,0:10:23.78,ssrly,,0,0,0,,Başkalarına karşı anlayış gösterme yeteneği etkileyici, ayrıca...
+Dialogue: 0,0:10:24.60,0:10:28.21,ssrly,,0,0,0,,Afedersiniz, o masaya daha fazla içki getirin lütfen.
+Dialogue: 0,0:10:28.21,0:10:31.79,ssrly,,0,0,0,,Ayrıca bu adam balığı beyenmemiş gibi gözüküyor.
+Dialogue: 0,0:10:31.79,0:10:33.73,ssrly,,0,0,0,,Lütfen ona başka bir şey getirin.
+Dialogue: 0,0:10:34.16,0:10:35.87,ssrly,,0,0,0,,Evet, efendim.
+Dialogue: 0,0:10:35.87,0:10:40.30,ssrly,,0,0,0,,Bütün çalışanların karakterlerini o şekilde inceliyor.
+Dialogue: 0,0:10:40.30,0:10:44.62,ssrly,,0,0,0,,İçeriye şüpheli kimsenin sızmadığından emin olmasını ona bırakabilirim sanırım.
+Dialogue: 0,0:10:48.63,0:10:50.22,ssrly,,0,0,0,,Bu güzel bir saç tokası.
+Dialogue: 0,0:10:50.66,0:10:51.44,ssrly,,0,0,0,,Öyle mi?
+Dialogue: 0,0:10:51.98,0:10:53.92,ssrly,,0,0,0,,Nezaketten de anlıyor.
+Dialogue: 0,0:10:55.52,0:10:57.78,ssrly,,0,0,0,,Sana bunu istemiyorum dedim!
+Dialogue: 0,0:10:57.78,0:10:59.12,ssrly,,0,0,0,,Çok özür dilerim!
+Dialogue: 0,0:11:02.00,0:11:03.29,ssrly,,0,0,0,,Ne kadar da yazık.
+Dialogue: 0,0:11:03.63,0:11:07.60,ssrly,,0,0,0,,Gurur duydukları balığı denemesini istemişti galiba.
+Dialogue: 0,0:11:07.60,0:11:10.10,ssrly,,0,0,0,,Bir çalışan için fazla zorladı.
+Dialogue: 0,0:11:18.02,0:11:20.90,ssrly,,0,0,0,,Ah kusuruma bakmayın.
+Dialogue: 0,0:11:20.90,0:11:25.66,ssrly,,0,0,0,,Böylesine bir ziyarette bunu yapmak onun için oldukça düşüncesiz bir davranıştı.
+Dialogue: 0,0:11:27.10,0:11:30.94,ssrly,,0,0,0,,Çalışan muhtemelen dövülecek ya da kovulacak.
+Dialogue: 0,0:11:31.81,0:11:36.53,ssrly,,0,0,0,,Umarım İmparatoriçe Gyokuyou'nun nezaki babasında da var.
+Dialogue: 0,0:11:44.18,0:11:45.12,ssrly,,0,0,0,,Bu da kim?
+Dialogue: 0,0:11:50.14,0:11:51.63,ssrly,,0,0,0,,Bir şey mi istemiştiniz?
+Dialogue: 0,0:11:56.08,0:11:58.13,ssrly,,0,0,0,,Kendimi tanıtayım dedim.
+Dialogue: 0,0:11:58.40,0:12:03.94,ssrly,,0,0,0,,Her ikimiz de isimli klanlardan olduğumuzdan belki de birbirimizi sık görebiliriz.
+Dialogue: 0,0:12:03.94,0:12:05.23,ssrly,,0,0,0,,Öyle mi?
+Dialogue: 0,0:12:05.60,0:12:09.15,ssrly,,0,0,0,,Dün gece seni oldukça etkileyici bir saç tokası takarken gördüm.
+Dialogue: 0,0:12:09.15,0:12:12.71,ssrly,,0,0,0,,Bu prenses oldukça dikkatli.
+Dialogue: 0,0:12:13.15,0:12:16.58,ssrly,,0,0,0,,Malesef, değerleri anlamada iyi değilim.
+Dialogue: 0,0:12:19.22,0:12:24.93,ssrly,,0,0,0,,Bu akşamki ziyafete nasıl giyineceğini görmeye can atıyorum.
+Dialogue: 0,0:12:27.20,0:12:29.81,ssrly,,0,0,0,,Bir tanışmadan çok rutin kontrol.
+Dialogue: 0,0:12:32.05,0:12:34.59,ssrly,,0,0,0,,Üvey kardeş Leydi Lishu'ya benzemiyor.
+Dialogue: 0,0:12:34.59,0:12:39.90,ssrly,,0,0,0,,Eğer benzeseydi Leydi Lishu'nun babasının babası olup olmadığı hakkında endişelenmesi gerekmezdi.
+Dialogue: 0,0:12:44.06,0:12:47.89,ssrly,,0,0,0,,Neyse, güne başlamak için ne güzel bir yol, başkasıyla uğraşmak.
+Dialogue: 0,0:12:53.18,0:12:54.10,ssrly,,0,0,0,,Bu da ne?
+Dialogue: 0,0:12:56.76,0:12:57.90,ssrly,,0,0,0,,Yapma.
+Dialogue: 0,0:12:58.64,0:13:00.76,ssrly,,0,0,0,,Eline batarsa iğneleri çıkarması zor oluyor.
+Dialogue: 0,0:13:00.90,0:13:01.97,ssrly,,0,0,0,,Suirei.
+Dialogue: 0,0:13:03.92,0:13:05.62,ssrly,,0,0,0,,Adı kaktüs.
+Dialogue: 0,0:13:05.62,0:13:08.05,ssrly,,0,0,0,,O tam olarak ne ve ne işe yarıyor?
+Dialogue: 0,0:13:08.46,0:13:10.64,ssrly,,0,0,0,,Uzak Batı'da bulunmuştu.
+Dialogue: 0,0:13:11.20,0:13:15.12,ssrly,,0,0,0,,Kuru iklimlere uyumlu, onları burada bir test olarak yetiştiriyorlar.
+Dialogue: 0,0:13:15.84,0:13:17.82,ssrly,,0,0,0,,Gövde ve meyvesi yenilebilir.
+Dialogue: 0,0:13:17.82,0:13:19.07,ssrly,,0,0,0,,Anlıyorum.
+Dialogue: 0,0:13:21.68,0:13:26.54,ssrly,,0,0,0,,Suirei de bir eczacı olduğu için yeni bitkilere merak ediyor.
+Dialogue: 0,0:13:27.23,0:13:28.79,ssrly,,0,0,0,,İlaç malzemesi olabilir mi?
+Dialogue: 0,0:13:29.58,0:13:30.99,ssrly,,0,0,0,,Emin değilim.
+Dialogue: 0,0:13:31.65,0:13:34.75,ssrly,,0,0,0,,Aloeveraya benziyorsa işe yarayabilir.
+Dialogue: 0,0:13:35.18,0:13:36.80,ssrly,,0,0,0,,Şurada onlardan da var.
+Dialogue: 0,0:13:37.46,0:13:41.14,ssrly,,0,0,0,,Eğer aloevera varsa biraz alabilir miyim?
+Dialogue: 0,0:13:41.33,0:13:43.10,ssrly,,0,0,0,,Yanık ilacın mı bitti?
+Dialogue: 0,0:13:43.52,0:13:48.48,ssrly,,0,0,0,,Hayır, yolculukta yediklerim biraz kabızlığa sebep oldu.
+Dialogue: 0,0:13:49.20,0:13:55.01,ssrly,,0,0,0,,Anlıyorum, o halde belki Leydi Lishu'ya da biraz vermeliyiz.
+Dialogue: 0,0:13:57.12,0:14:03.57,ssrly,,0,0,0,,Suirei, Leydi Ah-Duo ile seyahat ettiğinden Leydi Lishu'nun sağlığıyla da ilgileniyor.
+Dialogue: 0,0:14:04.14,0:14:07.64,ssrly,,0,0,0,,Yoğurt ile karıştırmak iyi olabilir.
+Dialogue: 0,0:14:08.35,0:14:09.95,ssrly,,0,0,0,,Bundan emin değilim.
+Dialogue: 0,0:14:10.29,0:14:10.67,ssrly,,0,0,0,,Neden?
+Dialogue: 0,0:14:11.34,0:14:14.29,ssrly,,0,0,0,,Leydi Lishu'nun yiyemediği birçok şey var
+Dialogue: 0,0:14:14.85,0:14:19.44,ssrly,,0,0,0,,Sazan balığı onda döküntüye neden oluyor ve bal da yemiyor.
+Dialogue: 0,0:14:19.81,0:14:24.84,ssrly,,0,0,0,,Süt ürünlerinden emin değilim ama bilmediği yemekleri yedirtmek karın ağrısına neden olabilir.
+Dialogue: 0,0:14:25.60,0:14:26.30,ssrly,,0,0,0,,Anlıyorum.
+Dialogue: 0,0:14:37.73,0:14:40.86,ssrly,,0,0,0,,Böyle anlarda keşke velet yanımda olsaydı.
+Dialogue: 0,0:14:43.49,0:14:45.50,ssrly,,0,0,0,,Bir erotik çizer olabilir mi?
+Dialogue: 0,0:14:45.50,0:14:47.73,ssrly,,0,0,0,,Çizmesi için çok sayıda modeli var.
+Dialogue: 0,0:14:52.87,0:14:53.57,ssrly,,0,0,0,,Bu da neydi?
+Dialogue: 0,0:14:54.06,0:14:57.84,ssrly,,0,0,0,,Batıdan gelen kişiler topraklarından getirdikleri nadir şeyleri sergiliyorlar.
+Dialogue: 0,0:14:58.40,0:15:00.88,ssrly,,0,0,0,,Duyduğuma göre en son "fil" denen bir şey getirmişler.
+Dialogue: 0,0:15:01.36,0:15:02.22,ssrly,,0,0,0,,Bir fil mi?
+Dialogue: 0,0:15:03.87,0:15:05.30,ssrly,,0,0,0,,Bu ses de mi bir filden geliyor?
+Dialogue: 0,0:15:05.98,0:15:09.02,ssrly,,0,0,0,,Hayır, bu muhtemelen bir kaplan falan.
+Dialogue: 0,0:15:09.89,0:15:12.40,ssrly,,0,0,0,,Belkide bu geceki ziyafette onu çıkaracaklardır.
+Dialogue: 0,0:15:13.28,0:15:14.85,ssrly,,0,0,0,,Bunu sabırsızlıkla bekliyorum.
+Dialogue: 0,0:15:17.21,0:15:19.50,ssrly,,0,0,0,,Müzik ya da dansı ilginç bulmuyorum,
+Dialogue: 0,0:15:19.50,0:15:22.50,ssrly,,0,0,0,,ama canlılar eğlenceli.
+Dialogue: 0,0:15:24.77,0:15:29.42,ssrly,,0,0,0,,Bir hizmetçi kaktüs suyu getirdi, ister miydiniz?
+Dialogue: 0,0:15:30.75,0:15:31.66,ssrly,,0,0,0,,Evet lütfen.
+Dialogue: 0,0:15:35.41,0:15:37.66,ssrly,,0,0,0,,Hoş geldiniz, Leydim.
+Dialogue: 0,0:15:37.94,0:15:40.56,ssrly,,0,0,0,,Lahan yine bir takım mı gönderdi?
+Dialogue: 0,0:15:40.92,0:15:43.76,ssrly,,0,0,0,,Şimdi, hadi ziyafete hazırlanalım.
+Dialogue: 0,0:15:55.57,0:15:57.54,ssrly,,0,0,0,,Yani La klanının prensesi bu kız.
+Dialogue: 0,0:15:57.54,0:15:59.62,ssrly,,0,0,0,,Duyduğuma göre o büyük komutan Lakan'ın kızıymış.
+Dialogue: 0,0:16:03.87,0:16:07.68,ssrly,,0,0,0,,Beğendiğimiz yemekleri tabağımıza almalıymışız.
+Dialogue: 0,0:16:07.68,0:16:09.62,ssrly,,0,0,0,,Bildiğin açık büfe bu.
+Dialogue: 0,0:16:10.34,0:16:12.95,ssrly,,0,0,0,,Hem burada ne olacak?
+Dialogue: 0,0:16:13.55,0:16:16.21,ssrly,,0,0,0,,Sadece bir önlem, kız kardeşim.
+Dialogue: 0,0:16:17.20,0:16:19.04,ssrly,,0,0,0,,Ama...
+Dialogue: 0,0:16:21.34,0:16:24.26,ssrly,,0,0,0,,Görünüşe göre, güzel tüyler her zaman güzel kuşlar anlamına gelmiyor.
+Dialogue: 0,0:16:24.26,0:16:25.11,ssrly,,0,0,0,,Kapa çeneni.
+Dialogue: 0,0:16:25.59,0:16:29.88,ssrly,,0,0,0,,Sanırım güllerin ve şakayıkların olduğu bahçede bir otun büyüdüğünü ima ediyorsun.
+Dialogue: 0,0:16:30.31,0:16:32.74,ssrly,,0,0,0,,Merak etme, en azından bir papatyasın.
+Dialogue: 0,0:16:34.86,0:16:37.19,ssrly,,0,0,0,,Siz La klanının prensesi misiniz?
+Dialogue: 0,0:16:39.91,0:16:40.89,ssrly,,0,0,0,,Merhaba.
+Dialogue: 0,0:16:48.78,0:16:52.22,ssrly,,0,0,0,,Burası eskiden Yi klanı tarafından yapılmıştı.
+Dialogue: 0,0:16:52.60,0:16:55.02,ssrly,,0,0,0,,Son derece abartılı.
+Dialogue: 0,0:16:57.37,0:16:59.56,ssrly,,0,0,0,,Jinshi-sama henüz ortalıkta yok.
+Dialogue: 0,0:17:00.46,0:17:02.56,ssrly,,0,0,0,,Oradaki Leydi Lishu mu?
+Dialogue: 0,0:17:03.56,0:17:07.01,ssrly,,0,0,0,,Buradaki hiç kimse Leydi Ah-Duo'nun erkek tarzını görüp onun bir kadın
+Dialogue: 0,0:17:07.01,0:17:11.78,ssrly,,0,0,0,,ve imparatorun eski cariyesi olduğunu tahmin edemez.
+Dialogue: 0,0:17:15.18,0:17:18.23,ssrly,,0,0,0,,Ah, ben de senin hangi asil leydi olduğunu merak ediyordum.
+Dialogue: 0,0:17:18.23,0:17:19.31,ssrly,,0,0,0,,Şaka yapıyorsdunuz.
+Dialogue: 0,0:17:20.65,0:17:23.68,ssrly,,0,0,0,,Bize müsade edin. Gidip iş konuşmamız gerekiyor.
+Dialogue: 0,0:17:24.15,0:17:24.73,ssrly,,0,0,0,,Evet.
+Dialogue: 0,0:17:29.03,0:17:30.40,ssrly,,0,0,0,,{\pos(968,104)}Öyle mi? Bu etkileyici.
+Dialogue: 0,0:17:30.91,0:17:34.91,ssrly,,0,0,0,,{\pos(944,196)}Benim kız kardeşim içkiyi çok sever. Bir keresinde beş erkekten daha çok içmişti.
+Dialogue: 0,0:17:34.91,0:17:37.17,ssrly,,0,0,0,,Ne dediklerini hiç anlayamıyorum.
+Dialogue: 0,0:17:37.87,0:17:40.23,ssrly,,0,0,0,,İş anlaşmalarına yardımım dokunamayacak.
+Dialogue: 0,0:17:41.29,0:17:43.39,ssrly,,0,0,0,,{\pos(924,116)}Ah, bir saniye müsade eder misin?
+Dialogue: 0,0:17:48.41,0:17:51.59,ssrly,,0,0,0,,Sanırım sadece her şeyi zehir için tatmalıyım?
+Dialogue: 0,0:17:52.19,0:17:54.56,ssrly,,0,0,0,,Evet, çok sarhoş olma.
+Dialogue: 0,0:17:55.99,0:17:58.89,ssrly,,0,0,0,,Seyahat sırasında bir varili kendi başına bitirdiğini duydum.
+Dialogue: 0,0:17:59.55,0:18:00.55,ssrly,,0,0,0,,Bunu ona kim söyledi?
+Dialogue: 0,0:18:09.56,0:18:14.01,ssrly,,0,0,0,,Shaoh çok uluslu bir krallık olduğundan birçok güzel kadın var.
+Dialogue: 0,0:18:14.39,0:18:19.37,ssrly,,0,0,0,,Lahan demişti ki "Mesele güzel bir insanın görünüşü değil, onları oluşturan sayıların güzelliğidir"
+Dialogue: 0,0:18:19.37,0:18:22.04,ssrly,,0,0,0,,Ya da buna benzer bir şey.
+Dialogue: 0,0:18:22.60,0:18:25.53,ssrly,,0,0,0,,İmparatorun erkek kardeşi bu kadınlardan daha güzel.
+Dialogue: 0,0:18:26.06,0:18:27.15,ssrly,,0,0,0,,Çok kaba biri.
+Dialogue: 0,0:18:28.92,0:18:32.55,ssrly,,0,0,0,,Maomao, eğer yeterince çabalarsan sende gelecek nesilde güzel bir şey yapabilir-
+Dialogue: 0,0:18:47.03,0:18:49.04,ssrly,,0,0,0,,Herkes çok uzun.
+Dialogue: 0,0:18:49.04,0:18:51.69,ssrly,,0,0,0,,Çevirmen ve yardımcı ...
+Dialogue: 0,0:18:52.23,0:18:53.60,ssrly,,0,0,0,,O kadın liderleri mi?
+Dialogue: 0,0:18:54.13,0:18:55.80,ssrly,,0,0,0,,Bir tüccara benzemiyor.
+Dialogue: 0,0:18:57.28,0:19:00.89,ssrly,,0,0,0,,O geçen yıl başkente gelen elçilerden biri.
+Dialogue: 0,0:19:02.94,0:19:04.12,ssrly,,0,0,0,,Ana konu bu mu?
+Dialogue: 0,0:19:05.21,0:19:07.70,ssrly,,0,0,0,,Seninle daha fazla konuşmak istiyorum.
+Dialogue: 0,0:19:14.11,0:19:16.09,ssrly,,0,0,0,,Batılı tüccar? Aynen, aynen.
+Dialogue: 0,0:19:21.64,0:19:26.24,ssrly,,0,0,0,,Diğer elçi Shi klanıyla feifa tabancaları için anlaşma yapıyordu.
+Dialogue: 0,0:19:28.19,0:19:33.03,ssrly,,0,0,0,,Buna rağmen bu elçi farklı bir anlaşma yapmaya çalışıyor.
+Dialogue: 0,0:19:33.61,0:19:34.97,ssrly,,0,0,0,,Bu çok cesurca.
+Dialogue: 0,0:19:36.80,0:19:39.35,ssrly,,0,0,0,,Ama, neden Lahanla anlaşma yapsın ki?
+Dialogue: 0,0:19:47.35,0:19:51.02,ssrly,,0,0,0,,Buradaki dekorasyonlar Batı'dan esinlenilerek yapılmış.
+Dialogue: 0,0:19:51.53,0:19:53.05,ssrly,,0,0,0,,Evet, bu doğru.
+Dialogue: 0,0:19:53.63,0:19:56.70,ssrly,,0,0,0,,Bazı mobilyalar modası geçmiş olsa da.
+Dialogue: 0,0:19:57.31,0:20:00.61,ssrly,,0,0,0,,Pazarlık etmek için beni seçmenizden onur duydum.
+Dialogue: 0,0:20:01.18,0:20:04.11,ssrly,,0,0,0,,Ama eğer mümkünse yalnız konuşmayı tercih ederim.
+Dialogue: 0,0:20:04.76,0:20:07.17,ssrly,,0,0,0,,Bu neyden bahsedeceğimize bağlıdır.
+Dialogue: 0,0:20:07.57,0:20:08.56,ssrly,,0,0,0,,Lahan-sama.
+Dialogue: 0,0:20:09.07,0:20:11.08,ssrly,,0,0,0,,Adı telafuz etmesi için fazla zor gözüküyor.
+Dialogue: 0,0:20:11.50,0:20:15.86,ssrly,,0,0,0,,Lahan-sama, Batı'dan gelen şeylerle ilgileniyor musunuz?
+Dialogue: 0,0:20:16.56,0:20:20.17,ssrly,,0,0,0,,Evet, merak etmeyenlerin nadir olduğunu düşünüyorum.
+Dialogue: 0,0:20:22.17,0:20:25.92,ssrly,,0,0,0,,Lahan-sama, sizinle iyi bir ilişkimiz olacağını düşünüyorum.
+Dialogue: 0,0:20:34.94,0:20:38.70,ssrly,,0,0,0,,Bu ilginç, ama bu gerçekten iki taraf içinde faydalı mı?
+Dialogue: 0,0:20:39.29,0:20:42.92,ssrly,,0,0,0,,Benim açımdan bu gerçekten uygun bir fiyat.
+Dialogue: 0,0:20:43.69,0:20:44.20,ssrly,,0,0,0,,Sadece...
+Dialogue: 0,0:20:44.63,0:20:48.00,ssrly,,0,0,0,,Daha önce böyle bir anlaşma teklif edilmemiştim.
+Dialogue: 0,0:20:48.17,0:20:53.43,ssrly,,0,0,0,,Tahılları ülkenize kadar taşıyarak kazanç yapmanın zor olacağını düşünüyorum.
+Dialogue: 0,0:20:53.91,0:20:55.05,ssrly,,0,0,0,,Muhtemelen.
+Dialogue: 0,0:20:55.90,0:21:00.85,ssrly,,0,0,0,,Bu anlaşmayı size düşünmeden getirmedim.
+Dialogue: 0,0:21:05.11,0:21:08.60,ssrly,,0,0,0,,Eğer denizden gidersek, devasa bir miktar taşıyabiliriz.
+Dialogue: 0,0:21:09.25,0:21:14.51,ssrly,,0,0,0,,Bunun yanı sıra, ülkemizde buğday ve pirinç fiyatlarında bir artış yaşanacak.
+Dialogue: 0,0:21:15.44,0:21:18.76,ssrly,,0,0,0,,Bunun politik olduğunu düşünmüştüm ama aslında parayla mı alakalıymış?
+Dialogue: 0,0:21:19.03,0:21:21.49,ssrly,,0,0,0,,Anlaşmanın içeriğini tam anlamıyorum.
+Dialogue: 0,0:21:21.74,0:21:24.19,ssrly,,0,0,0,,Aslında ilgili de değilim.
+Dialogue: 0,0:21:24.19,0:21:27.78,ssrly,,0,0,0,,Ülkemiz yakında böcek salgınına uğrayacak.
+Dialogue: 0,0:21:28.28,0:21:29.19,ssrly,,0,0,0,,Kuzeyin felaketi.
+Dialogue: 0,0:21:33.76,0:21:34.47,ssrly,,0,0,0,,Yoksa,
+Dialogue: 0,0:21:35.10,0:21:36.23,ssrly,,0,0,0,,Kuzeyin felaketi.
+Dialogue: 0,0:21:38.93,0:21:40.60,ssrly,,0,0,0,,Shaoh'un kuzeyi Hokuaren.
+Dialogue: 0,0:21:41.05,0:21:43.00,ssrly,,0,0,0,,Hokuaren, Hokuaren.
+Dialogue: 0,0:21:45.14,0:21:49.50,ssrly,,0,0,0,,Jinshi-sama'nın endişelendiği şeyler burada birleşiyor...
+Dialogue: 0,0:21:51.40,0:21:56.47,ssrly,,0,0,0,,Eğer bu anlaşma yapılamazsa bir talebim olacak.
+Dialogue: 0,0:21:58.15,0:22:03.03,ssrly,,0,0,0,,Kaçışımıza yardım edebilir misiniz?
+Dialogue: 0,0:22:08.26,0:22:09.31,ssrly,,0,0,0,,Kaçış?
+Dialogue: 0,0:23:53.74,0:23:55.93,ssrly,,0,0,0,,{\pos(868,120)}Sonraki Bölüm: Şölen
